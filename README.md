@@ -379,8 +379,9 @@ Potential directions to extend this project:
 
 ## 🤝 Contributing
 
-Contributions are welcome! If you'd like to improve this project:
+Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTING.md) for details on how to get started.
 
+### Quick Start for Contributors
 1. **Fork** the repository
 2. **Create** a feature branch (`git checkout -b feature/AmazingFeature`)
 3. **Commit** your changes (`git commit -m 'Add some AmazingFeature'`)
@@ -392,8 +393,8 @@ Contributions are welcome! If you'd like to improve this project:
 - Implement additional baseline models (ARIMA, Prophet, XGBoost)
 - Improve documentation and add docstrings
 - Add unit tests for data preprocessing functions
-- Create a requirements.txt or environment.yml file
 - Add Docker support for reproducible environments
+- Create tutorials or example notebooks
 
 ---
 
@@ -416,7 +417,9 @@ For questions, suggestions, or collaboration opportunities:
 
 ## 📄 License
 
-This project currently does not have a specified license. Please choose an appropriate license before allowing others to reuse or distribute the code. Also verify the dataset's own license separately.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+**Note:** Also verify the dataset's own license separately before redistributing the data.
 
 ---
 
